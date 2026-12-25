@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Show What You've Done | LSC 2027 CV Guide</title>
+<meta name="description" content="The LSC 2027 CV Guide: turn what employers ask for into what your CV shows. Practical rewrites for life sciences professionals in Ireland.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;800;900&family=Roboto+Slab:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#111010;--panel:#171515;--panel2:#1d1919;--white:#f8f6f2;--muted:#e8e1dc;--soft:#b9afa9;--line:#39312f;--pink:#e11757;--yellow:#e0d51c;--orange:#dd6911;--red:#e42231;--amber:#ec9e2b;--coral:#eb5f30;--wine:#cc1045}
+.pink{--c:var(--pink);--on:#fff}.yellow{--c:var(--yellow);--on:#111}.orange{--c:var(--orange);--on:#fff}.red{--c:var(--red);--on:#fff}.coral{--c:var(--coral);--on:#fff}.wine{--c:var(--wine);--on:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--white);font-family:'Roboto Slab',Georgia,serif;font-size:16px;line-height:1.7}
+a{color:var(--yellow)}
+h1,h2,h3{font-family:Roboto,Arial,sans-serif;font-weight:800;letter-spacing:-.02em;color:var(--white);line-height:1.15}
+svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
+.wrap{width:min(100%,1180px);margin:0 auto;padding:0 clamp(20px,5vw,64px)}
+
+.site-header{width:min(100%,1180px);margin:0 auto;padding:28px clamp(20px,5vw,64px) 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{width:250px;height:auto;display:block}
+.badge{font:900 clamp(16px,2vw,22px)/1 Roboto,Arial,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#111;background:var(--yellow);padding:14px 20px;border-radius:4px;white-space:nowrap}
+.stripe{display:flex;height:6px}.stripe i{flex:1;background:var(--c)}
+
+/* hero: ask vs show */
+.hero{padding:48px 0 40px}
+.eyebrow{display:inline-block;font:900 clamp(14px,1.5vw,17px)/1.3 Roboto,Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--yellow);margin-bottom:14px}
+h1{font-size:clamp(36px,5vw,62px);font-weight:900;max-width:880px;margin-bottom:18px}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{color:var(--muted);font-size:17px;max-width:760px}
+.askshow{display:grid;grid-template-columns:1fr 60px 1fr;gap:0;margin-top:34px;align-items:stretch}
+.side{border-radius:8px;padding:22px 24px}
+.side.ask{background:var(--panel);border:1px dashed #5a4b49}
+.side.show{background:var(--pink);color:#fff}
+.side small{display:block;font:900 13px Roboto,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin-bottom:10px;color:var(--soft)}
+.side.show small{color:#ffd9e4}
+.side p{font:700 20px/1.45 'Roboto Slab',Georgia,serif}
+.side.ask p{color:var(--soft);text-decoration:line-through;text-decoration-color:#e1175799;text-decoration-thickness:2px}
+.mid{display:grid;place-items:center;color:var(--yellow)}.mid svg{width:36px;height:36px;stroke-width:2.6}
+
+section.step{padding:52px 0;border-top:1px solid var(--line);scroll-margin-top:10px}
+.head{display:flex;align-items:center;gap:16px;margin-bottom:14px}
+.sq{flex:0 0 auto;width:52px;height:52px;border-radius:6px;display:grid;place-items:center;background:var(--c);color:var(--on)}
+.sq svg{width:26px;height:26px}
+.num{font:900 13px Roboto,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--yellow)}
+h2{font-size:clamp(28px,3.3vw,40px)}
+section.step>.wrap>p{color:var(--muted);max-width:860px}
+
+/* translator */
+.tr{display:grid;grid-template-columns:280px 1fr;gap:18px;margin-top:24px}
+.tabs{display:flex;flex-direction:column;gap:8px}
+.tab{all:unset;cursor:pointer;display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:6px;background:var(--panel);border:1px solid var(--line);border-left:6px solid var(--c);font:800 15px/1.3 Roboto,Arial,sans-serif;color:var(--white)}
+.tab:hover{background:var(--panel2)}
+.tab[aria-selected="true"]{background:var(--c);color:var(--on);border-color:var(--c)}
+.tab:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.pane{display:none;border-radius:8px;background:var(--panel);border:1px solid var(--line);overflow:hidden}
+.pane.on{display:block}
+.pane-top{padding:18px 22px;background:var(--c);color:var(--on)}
+.pane-top small{display:block;font:900 12px Roboto,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;opacity:.85}
+.pane-top b{display:block;font:900 26px/1.2 Roboto,Arial,sans-serif;color:var(--on)}
+.pane-body{padding:20px 22px;display:grid;gap:14px}
+.line{display:grid;grid-template-columns:110px 1fr;gap:14px;align-items:start}
+.line .lb{font:900 12px/1.6 Roboto,Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.line.weak .lb{color:var(--soft)}
+.line.weak p{color:var(--soft);font-style:italic}
+.line.strong .lb{color:var(--yellow)}
+.line.strong p{color:#fff;font-weight:600;background:#241c1e;border-left:4px solid var(--yellow);padding:10px 14px;border-radius:0}
+.line.why .lb{color:var(--pink)}
+.line.why p{color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips em{font:700 13px Roboto,Arial,sans-serif;font-style:normal;color:#fff;padding:5px 11px;border-radius:30px;background:var(--panel2);border:1px solid var(--line)}
+
+/* formula */
+.formula{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:26px;border-radius:8px;overflow:hidden}
+.fb{padding:20px;background:var(--c);color:var(--on);position:relative}
+.fb b{display:block;font:900 22px Roboto,Arial,sans-serif;color:var(--on)}
+.fb span{display:block;font-size:14px;line-height:1.5;margin-top:6px}
+.fb i{display:block;font:700 15px/1.4 'Roboto Slab',serif;font-style:normal;margin-top:14px;padding-top:12px;border-top:1px solid rgba(255,255,255,.35)}
+.yellow.fb i{border-top-color:rgba(0,0,0,.2)}
+.result{margin-top:14px;padding:18px 22px;border-radius:8px;background:var(--panel);border:1px solid var(--line);font:700 18px/1.55 'Roboto Slab',serif}
+.result small{display:block;font:900 12px Roboto,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--yellow);margin-bottom:6px}
+.result p{color:#fff}
+
+/* six second scan: cv mock */
+.scan{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:26px;align-items:start}
+.cv{background:#f8f6f2;color:#222;border-radius:6px;padding:26px 26px 30px;position:relative;box-shadow:0 0 0 1px var(--line)}
+.cv .zone{position:relative;border-radius:4px;padding:10px 12px;margin-bottom:10px;border:2px solid var(--c)}
+.cv .zone .tagn{position:absolute;left:-14px;top:-14px;width:28px;height:28px;border-radius:50%;background:var(--c);color:var(--on);display:grid;place-items:center;font:900 14px Roboto,Arial,sans-serif}
+.cv .nm{font:900 20px Roboto,Arial,sans-serif;color:#111}
+.cv .hl{font:700 14px Roboto,Arial,sans-serif;color:#444}
+.cv .bar{height:8px;border-radius:4px;background:#d8d2cc;margin:7px 0}
+.cv .bar.s{width:60%}.cv .bar.m{width:80%}
+.cv .ct{font:500 12.5px Roboto,Arial,sans-serif;color:#555;margin-top:4px}
+.cv .ps{font:400 12.5px/1.5 Roboto,Arial,sans-serif;color:#444;margin-top:3px}
+.cv .sys{display:flex;flex-wrap:wrap;gap:5px}
+.cv .sys span{font:700 11px Roboto,Arial,sans-serif;background:#e9e3dd;border-radius:3px;padding:3px 7px;color:#333}
+.cv .faded{opacity:.45;border:0;padding:0 12px}
+.notes{display:grid;gap:12px}
+.note{display:flex;gap:14px;align-items:flex-start;padding:16px 18px;border-radius:6px;background:var(--panel);border:1px solid var(--line);border-left:6px solid var(--c)}
+.note .n{flex:0 0 32px;height:32px;border-radius:50%;background:var(--c);color:var(--on);display:grid;place-items:center;font:900 15px Roboto,Arial,sans-serif}
+.note b{display:block;font:800 17px Roboto,Arial,sans-serif;margin-bottom:3px}
+.note span{font-size:14.5px;color:var(--soft);line-height:1.55;display:block}
+
+/* disciplines */
+.disc{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:24px}
+.dc{border-radius:8px;background:var(--panel);border:1px solid var(--line);overflow:hidden}
+.dc h3{font-size:17px;padding:14px 16px;background:var(--c);color:var(--on)}
+.dc ul{list-style:none;padding:10px 16px 14px}
+.dc li{position:relative;padding:5px 0 5px 22px;font-size:14px;color:var(--muted);line-height:1.45}
+.dc li::before{content:"";position:absolute;left:0;top:10px;width:8px;height:8px;border-top:2.4px solid var(--c);border-right:2.4px solid var(--c);transform:rotate(45deg)}
+.yellow.dc li::before{border-color:var(--yellow)}
+
+.names{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:24px}
+.names .nm{padding:18px;border-radius:8px;background:var(--c);color:var(--on)}
+.names .nm b{display:block;font:900 18px/1.25 Roboto,Arial,sans-serif;color:var(--on);margin-bottom:6px}
+.names .nm span{display:block;font-size:14px;line-height:1.5}
+/* contractor projects table */
+.proj{margin-top:24px;border-radius:8px;overflow:hidden;border:1px solid var(--line)}
+.proj-row{display:grid;grid-template-columns:1.1fr 1fr 1.6fr 1.4fr;gap:0}
+.proj-row>div{padding:12px 16px;border-bottom:1px solid var(--line);font-size:14.5px;color:var(--muted)}
+.proj-row.hd>div{background:var(--orange);color:#fff;font:900 13px Roboto,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;border-bottom:0}
+.proj-row:last-child>div{border-bottom:0}
+.proj-row>div:first-child{color:#fff;font-weight:600}
+
+.cvx{margin-top:24px;border-radius:8px;background:#f8f6f2;color:#222;padding:24px 26px;max-width:860px}
+.cvx-h{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;padding-bottom:12px;border-bottom:3px solid var(--orange)}
+.cvx-h b{display:block;font:900 20px Roboto,Arial,sans-serif;color:#111}
+.cvx-h span{font:500 15px Roboto,Arial,sans-serif;color:#555}
+.cvx em{font:700 13px Roboto,Arial,sans-serif;font-style:normal;color:#8a4a12;white-space:nowrap}
+.cvx-p{padding:14px 0 4px;border-bottom:1px solid #e2dbd4}
+.cvx-p:last-child{border-bottom:0}
+.cvx-t{display:flex;justify-content:space-between;gap:12px}
+.cvx-t b{font:800 16px Roboto,Arial,sans-serif;color:#111}
+.cvx ul{list-style:none;margin-top:6px}
+.cvx li{position:relative;padding:4px 0 4px 20px;font-size:14.5px;color:#333;line-height:1.5}
+.cvx li::before{content:"";position:absolute;left:0;top:11px;width:7px;height:7px;border-top:2.4px solid var(--orange);border-right:2.4px solid var(--orange);transform:rotate(45deg)}
+/* quick fixes */
+.fixes{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:24px}
+.fx{padding:18px 20px;border-radius:8px;background:var(--panel);border:1px solid var(--line);border-top:6px solid var(--c)}
+.fx .sq{width:44px;height:44px;margin-bottom:12px}
+.fx .sq svg{width:22px;height:22px}
+.fx b{display:block;font:800 17px Roboto,Arial,sans-serif;margin-bottom:4px}
+.fx span{font-size:14.5px;color:var(--soft);line-height:1.55;display:block}
+
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:4px;font:800 15px Roboto,Arial,sans-serif;text-decoration:none;background:var(--pink);color:#fff;border:2px solid var(--pink)}
+.btn svg{width:18px;height:18px;stroke-width:2.6}
+.btn.ghost{background:transparent;border-color:#fff;color:#fff}
+.btn:hover,.btn:focus-visible{filter:brightness(1.1)}
+.cta{padding:10px 0 56px}
+.cta-box{display:grid;grid-template-columns:1.4fr auto;gap:30px;align-items:center;padding:36px;border-radius:8px;background:var(--yellow);color:#111}
+.cta-box h2{color:#111;font-size:clamp(28px,3.2vw,38px);margin-bottom:10px}
+.cta-box p{color:#2a2622;font-size:16.5px}
+.cta-box .btn{background:#111;border-color:#111}
+.cta-box .btn.ghost{background:transparent;border-color:#111;color:#111}
+footer{border-top:1px solid var(--line);background:#0c0b0b}
+.fwrap{width:min(100%,1180px);margin:0 auto;padding:28px clamp(20px,5vw,64px) 36px;display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}
+footer img{width:200px;height:auto;display:block}
+.contact{display:flex;gap:22px;flex-wrap:wrap}
+.contact a{display:flex;gap:10px;align-items:center;text-decoration:none;color:#fff;font:800 16px/1.2 Roboto,Arial,sans-serif}
+.contact small{display:block;font:700 11px Roboto,Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--soft);margin-bottom:3px}
+.ci{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--c);color:var(--on)}
+.ci svg{width:19px;height:19px}
+
+@media(max-width:980px){.names{grid-template-columns:repeat(2,1fr)}.disc{grid-template-columns:repeat(2,1fr)}.tr{grid-template-columns:1fr}.tabs{flex-direction:row;flex-wrap:wrap}.tab{flex:1 1 45%}}
+@media(max-width:760px){
+  .site-header{flex-direction:column;align-items:flex-start}.brand{width:210px}
+  .askshow{grid-template-columns:1fr}.mid{transform:rotate(90deg);height:44px}
+  .formula,.scan,.fixes,.disc,.names{grid-template-columns:1fr}
+  .cvx-h,.cvx-t{flex-direction:column;gap:2px}
+  .line{grid-template-columns:1fr;gap:4px}
+  .proj-row{grid-template-columns:1fr}.proj-row.hd{display:none}.proj-row>div{border-bottom:0;padding:6px 16px}.proj-row{border-bottom:1px solid var(--line);padding:8px 0}
+  .cta-box{grid-template-columns:1fr;padding:26px 22px}
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <img class="brand" src="lsc-logo.png" alt="LSC, connecting success" width="606" height="121">
+  <div class="badge">2027 CV Guide</div>
+</header>
+<div class="stripe"><i class="pink"></i><i class="yellow"></i><i class="orange"></i><i class="red"></i><i class="coral"></i><i class="wine"></i></div>
+
+<section class="hero"><div class="wrap">
+  <p class="eyebrow">The LSC 2027 CV Guide</p>
+  <h1>Your experience might be <em>stronger</em> than your CV suggests</h1>
+  <p class="lead">Most CVs we see list the right words. Far fewer show the proof behind them. Here's how to turn what employers ask for into what your CV actually shows, with real rewrites you can borrow.</p>
+  <div class="askshow">
+    <div class="side ask"><small>What most CVs say</small><p>"Extensive GMP and validation experience."</p></div>
+    <div class="mid"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+    <div class="side show"><small>What gets noticed</small><p>"Led IQ/OQ for a new aseptic filling line in a commercial biologics facility, closing all protocol deviations before handover."</p></div>
+  </div>
+</div></section>
+
+<main>
+<section class="step" id="translator"><div class="wrap">
+  <div class="head"><div class="sq pink"><svg viewBox="0 0 24 24"><path d="M4 7h13l-3-3M20 17H7l3 3"/></svg></div><div><p class="num">Step 01</p><h2>Turn common phrases into proof</h2></div></div>
+  <p>Pick a phrase. See how it usually appears on a CV, how to rewrite it, and why the stronger version works.</p>
+  <div class="tr">
+    <div class="tabs" role="tablist" aria-label="CV phrases">
+      <button class="tab pink" role="tab" aria-selected="true" aria-controls="p1" id="t1">"GMP experience"</button>
+      <button class="tab yellow" role="tab" aria-selected="false" aria-controls="p2" id="t2">"Validation experience"</button>
+      <button class="tab orange" role="tab" aria-selected="false" aria-controls="p3" id="t3">"DeltaV experience"</button>
+      <button class="tab red" role="tab" aria-selected="false" aria-controls="p4" id="t4">"Project delivery"</button>
+      <button class="tab coral" role="tab" aria-selected="false" aria-controls="p5" id="t5">"Stakeholder management"</button>
+      <button class="tab wine" role="tab" aria-selected="false" aria-controls="p6" id="t6">"Data and AI skills"</button>
+    </div>
+    <div>
+      <div class="pane pink on" role="tabpanel" id="p1" aria-labelledby="t1">
+        <div class="pane-top"><small>Employers ask for</small><b>GMP experience</b></div>
+        <div class="pane-body">
+          <div class="line weak"><span class="lb">Usual CV</span><p>"Strong GMP experience in a regulated environment."</p></div>
+          <div class="line strong"><span class="lb">Rewrite</span><p>"Five years in sterile fill-finish at a commercial biologics site, owning deviations and CAPAs for two filling lines and supporting a successful regulatory inspection."</p></div>
+          <div class="line why"><span class="lb">Why</span><p>Every candidate has GMP. What separates you is the environment (sterile, oral solid dose, biologics, devices), the stage (clinical or commercial) and what you owned.</p></div>
+          <div class="line"><span class="lb" style="color:var(--soft)">Show</span><div class="chips"><em>Product type</em><em>Clinical or commercial</em><em>Your responsibilities</em><em>Inspections supported</em></div></div>
+        </div>
+      </div>
+      <div class="pane yellow" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+        <div class="pane-top"><small>Employers ask for</small><b>Validation experience</b></div>
+        <div class="pane-body">
+          <div class="line weak"><span class="lb">Usual CV</span><p>"Experienced in validation activities."</p></div>
+          <div class="line strong"><span class="lb">Rewrite</span><p>"Wrote and executed IQ/OQ/PQ protocols for bioreactors and CIP skids on a greenfield project, working to a risk-based C&amp;Q approach and GAMP 5."</p></div>
+          <div class="line why"><span class="lb">Why</span><p>"Validation" covers equipment, process, cleaning, computer systems and more. Hiring managers need to know which kind, and whether you wrote, executed or approved.</p></div>
+          <div class="line"><span class="lb" style="color:var(--soft)">Show</span><div class="chips"><em>Equipment, process, cleaning or CSV</em><em>Wrote, executed or approved</em><em>Greenfield or brownfield</em></div></div>
+        </div>
+      </div>
+      <div class="pane orange" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
+        <div class="pane-top"><small>Employers ask for</small><b>DeltaV experience</b></div>
+        <div class="pane-body">
+          <div class="line weak"><span class="lb">Usual CV</span><p>"Systems: DeltaV, PLC, SCADA."</p></div>
+          <div class="line strong"><span class="lb">Rewrite</span><p>"Configured DeltaV batch phases and equipment modules for a new downstream suite, and supported FAT, SAT and the cutover to production."</p></div>
+          <div class="line why"><span class="lb">Why</span><p>A system name in a list says you've seen it. The detail says what you did with it: configure, troubleshoot, upgrade or operate, and at which project stage.</p></div>
+          <div class="line"><span class="lb" style="color:var(--soft)">Show</span><div class="chips"><em>Version or module</em><em>Configure, support or operate</em><em>FAT, SAT, go-live</em></div></div>
+        </div>
+      </div>
+      <div class="pane red" role="tabpanel" id="p4" aria-labelledby="t4" hidden>
+        <div class="pane-top"><small>Employers ask for</small><b>Project delivery</b></div>
+        <div class="pane-body">
+          <div class="line weak"><span class="lb">Usual CV</span><p>"Delivered projects on time and within budget."</p></div>
+          <div class="line strong"><span class="lb">Rewrite</span><p>"Managed the tech transfer of a new product line, coordinating QA, engineering and vendors to hit the PPQ milestone two weeks early."</p></div>
+          <div class="line why"><span class="lb">Why</span><p>Milestones are proof. Name the project, your role in it, who you coordinated and the milestone you hit.</p></div>
+          <div class="line"><span class="lb" style="color:var(--soft)">Show</span><div class="chips"><em>Project and phase</em><em>Your role</em><em>Milestone delivered</em><em>Scale or budget, if shareable</em></div></div>
+        </div>
+      </div>
+      <div class="pane coral" role="tabpanel" id="p5" aria-labelledby="t5" hidden>
+        <div class="pane-top"><small>Employers ask for</small><b>Stakeholder management</b></div>
+        <div class="pane-body">
+          <div class="line weak"><span class="lb">Usual CV</span><p>"Excellent communication and stakeholder management skills."</p></div>
+          <div class="line strong"><span class="lb">Rewrite</span><p>"Ran weekly status meetings across QA, production and three equipment vendors, keeping a shutdown on schedule with zero unplanned downtime."</p></div>
+          <div class="line why"><span class="lb">Why</span><p>Soft skills only land with an example. Say who you worked across, how often, and what it achieved.</p></div>
+          <div class="line"><span class="lb" style="color:var(--soft)">Show</span><div class="chips"><em>Which teams</em><em>How you kept them aligned</em><em>The outcome</em></div></div>
+        </div>
+      </div>
+      <div class="pane wine" role="tabpanel" id="p6" aria-labelledby="t6" hidden>
+        <div class="pane-top"><small>Employers ask for</small><b>Data and AI skills</b></div>
+        <div class="pane-body">
+          <div class="line weak"><span class="lb">Usual CV</span><p>"Proficient in Excel and familiar with AI tools."</p></div>
+          <div class="line strong"><span class="lb">Rewrite</span><p>"Built a trending dashboard for deviation data that cut weekly reporting time, and used AI tools to draft first versions of SOP updates for review."</p></div>
+          <div class="line why"><span class="lb">Why</span><p>Clients increasingly ask for technical expertise paired with digital capability. Show where you used data or AI in your actual work, and where human review stayed in the loop.</p></div>
+          <div class="line"><span class="lb" style="color:var(--soft)">Show</span><div class="chips"><em>Tool used</em><em>Problem solved</em><em>Time or quality gained</em></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="step" id="formula"><div class="wrap">
+  <div class="head"><div class="sq yellow"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></div><div><p class="num">Step 02</p><h2>Use the four-part line</h2></div></div>
+  <p>Almost every strong CV line has the same four parts. If one of yours feels flat, check which part is missing.</p>
+  <div class="formula">
+    <div class="fb pink"><b>Action</b><span>A strong verb for what you did</span><i>Led</i></div>
+    <div class="fb orange"><b>Scope</b><span>What, where and how big</span><i>IQ/OQ for 12 pieces of equipment</i></div>
+    <div class="fb yellow"><b>Context</b><span>The system, standard or environment</span><i>on a new aseptic filling line</i></div>
+    <div class="fb red"><b>Result</b><span>What changed because of you</span><i>handed over two weeks early</i></div>
+  </div>
+  <div class="result"><small>Put together</small><p>Led IQ/OQ for 12 pieces of equipment on a new aseptic filling line, handed over two weeks early.</p></div>
+</div></section>
+
+<section class="step" id="scan"><div class="wrap">
+  <div class="head"><div class="sq orange"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></div><div><p class="num">Step 03</p><h2>Win the first glance</h2></div></div>
+  <p>A busy hiring manager reads the top third of your CV first. Make sure these four things are there before anything else.</p>
+  <div class="scan">
+    <div class="cv" aria-hidden="true">
+      <div class="zone pink" style="--c:var(--pink)"><span class="tagn">1</span><div class="nm">Your Name</div><div class="hl">Senior CQV Engineer | Biologics and aseptic</div><div class="ct">087 123 4567 · name@email.com · Cork, open to Limerick</div></div>
+      <div class="zone orange" style="--c:var(--orange)"><span class="tagn">2</span><div class="hl" style="color:#222">Professional summary</div><div class="ps">8 years in commissioning and qualification across biologics and sterile sites, from design through to handover…</div></div>
+      <div class="zone yellow" style="--c:#c9b900"><span class="tagn" style="background:var(--yellow);color:#111">3</span><div class="hl" style="color:#222">Systems and equipment</div><div class="sys"><span>Kneat</span><span>DeltaV</span><span>SAP</span><span>TrackWise</span><span>Isolators</span><span>Autoclaves</span><span>WFI</span></div></div>
+      <div class="zone red" style="--c:var(--red)"><span class="tagn">4</span><div class="hl" style="color:#222">Latest project</div><div class="ps">New fill-finish facility · CQV lead for isolators and autoclaves · handed over for PPQ on schedule</div></div>
+      <div class="zone faded"><div class="bar"></div><div class="bar m"></div><div class="bar s"></div></div>
+    </div>
+    <div class="notes">
+      <div class="note pink"><span class="n">1</span><div><b>Your details and a clear headline</b><span>Name, phone, email and location, plus where you're open to working. Then a headline with your title and the environment you know, such as biologics or aseptic.</span></div></div>
+      <div class="note orange"><span class="n">2</span><div><b>A strong professional summary</b><span>Your years of experience, the industry, your specialism and your strongest result. Tailor it to the type of site you're applying to.</span></div></div>
+      <div class="note yellow"><span class="n">3</span><div><b>The systems and equipment you know</b><span>Name them, in one place, so they're found at a glance. Extra systems can go in an appendix.</span></div></div>
+      <div class="note red"><span class="n">4</span><div><b>Your latest project first</b><span>Your most recent, most relevant work, with your role, the stage of the project and the result.</span></div></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="step" id="nameit"><div class="wrap">
+  <div class="head"><div class="sq yellow"><svg viewBox="0 0 24 24"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></div><div><p class="num">Step 04</p><h2>Name it, don't hint at it</h2></div></div>
+  <p>The advice our resourcers give most often: be specific. Under every role, say what <b style="color:#fff">you</b> did, and name the details a client is looking for.</p>
+  <div class="names">
+    <div class="nm pink"><b>Systems</b><span>DeltaV, SAP, TrackWise, LIMS, Kneat, MES</span></div>
+    <div class="nm yellow"><b>Projects and their value</b><span>The project, and its size or budget if you can share it</span></div>
+    <div class="nm orange"><b>Equipment</b><span>Bioreactors, isolators, autoclaves, CIP skids, HVAC</span></div>
+    <div class="nm red"><b>Project stage</b><span>Design, build, C&amp;Q, start-up or operations</span></div>
+    <div class="nm coral"><b>Leadership</b><span>Teams you led, vendors you managed</span></div>
+    <div class="nm wine"><b>Budget and cost</b><span>Budgets owned or savings delivered</span></div>
+    <div class="nm pink"><b>AI and digital tools</b><span>The tools you use and what you use them for</span></div>
+    <div class="nm yellow"><b>Your results</b><span>What changed because of your work</span></div>
+  </div>
+</div></section>
+<section class="step" id="disciplines"><div class="wrap">
+  <div class="head"><div class="sq red"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg></div><div><p class="num">Step 05</p><h2>What to show in your area</h2></div></div>
+  <p>The detail that makes a CV stand out depends on your discipline. Here's what to make sure is on yours.</p>
+  <div class="disc"><div class="dc pink"><h3>Engineering</h3><ul><li>The equipment and utilities you worked on, by name</li><li>Shutdowns, upgrades or new installs</li><li>Project phase: design, build, C&amp;Q or operations</li><li>The project and its value, where you can</li></ul></div><div class="dc yellow"><h3>QC and laboratory</h3><ul><li>Techniques and instruments, such as HPLC, GC and UV</li><li>Systems, such as LIMS and Empower</li><li>Method validation or transfer</li><li>Release, stability or micro testing</li></ul></div><div class="dc orange"><h3>Quality assurance</h3><ul><li>Deviations, CAPA and change control you owned</li><li>Batch release and QA on the floor</li><li>Inspections and audits supported</li><li>Systems, such as TrackWise, Veeva and SAP</li></ul></div><div class="dc red"><h3>Project management</h3><ul><li>Project type, size and phase</li><li>Teams and vendors you managed</li><li>Milestones delivered</li><li>Budget and cost you were responsible for</li></ul></div><div class="dc coral"><h3>Operations and MSAT</h3><ul><li>Processes, products and the scale you worked at</li><li>Tech transfers and PPQ</li><li>The equipment you ran or supported</li><li>Improvements you delivered</li></ul></div><div class="dc wine"><h3>Automation and CSV</h3><ul><li>Control systems, such as DeltaV, PCS7 and Rockwell</li><li>MES, such as Syncade, PAS-X and POMS, and historians like PI</li><li>What you did: configure, upgrade or support</li><li>Project stage: design, FAT, SAT or commissioning</li></ul></div><div class="dc pink"><h3>CQV</h3><ul><li>Protocols you wrote, executed or approved</li><li>Equipment, utilities or facilities</li><li>Systems, such as Kneat</li><li>Project stage and the handover you delivered</li></ul></div><div class="dc yellow"><h3>Supply chain and EHS</h3><ul><li>Systems, such as SAP, and processes you owned</li><li>Audits, permits or safety programmes</li><li>Improvements you delivered</li></ul></div></div>
+</div></section>
+
+<section class="step" id="fixes"><div class="wrap">
+  <div class="head"><div class="sq wine"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div><div><p class="num">Step 06</p><h2>Six quick fixes before you send it</h2></div></div>
+  <div class="fixes">
+    <div class="fx pink"><div class="sq pink"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h7"/></svg></div><b>1.5 to 2 pages</b><span>Keep detail for your last 5 to 10 years, and summarise anything older in a line or two.</span></div>
+    <div class="fx yellow"><div class="sq yellow"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg></div><b>Clear dates</b><span>Month and year for every role, and say if a role was a contract.</span></div>
+    <div class="fx orange"><div class="sq orange"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></svg></div><b>Spell out acronyms once</b><span>Not every reader knows your site's terms. Write it in full the first time.</span></div>
+    <div class="fx red"><div class="sq red"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><b>Explain breaks and gaps</b><span>A short line for travel, study or time off is better than leaving a question.</span></div>
+    <div class="fx coral"><div class="sq coral"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.9-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div><b>Location and availability</b><span>Where you're based, where you'd travel to and your notice period.</span></div>
+    <div class="fx wine"><div class="sq wine"><svg viewBox="0 0 24 24"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5"/></svg></div><b>Extra systems in an appendix</b><span>Keep the main pages focused, and list the rest of your systems at the end.</span></div>
+  </div>
+</div></section>
+</main>
+
+<section class="cta"><div class="wrap">
+  <div class="cta-box">
+    <div>
+      <h2>Updated your CV? Send it our way</h2>
+      <p>Send your updated CV to <b>recruit@lsc.ie</b> and we'll come back to you with roles that match what you're looking for in 2027.</p>
+    </div>
+    <div class="btns">
+      <a class="btn" href="https://lscconnect.com/jobs/" target="_blank" rel="noopener">Browse our latest roles <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</div></section>
+<footer>
+  <div class="fwrap">
+    <img src="lsc-logo.png" alt="LSC, connecting success" width="606" height="121">
+    <div class="contact">
+      <a href="tel:+353214777329"><span class="ci yellow"><svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg></span><span><small>Call us</small>+353 (0)21 4777 329</span></a>
+      <a><span class="ci pink"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span><small>Send your CV</small>recruit@lsc.ie</span></a>
+    </div>
+  </div>
+</footer>
+<script>
+  const tabs=[...document.querySelectorAll('.tab')];
+  tabs.forEach((t,i)=>{
+    t.addEventListener('click',()=>select(i));
+    t.addEventListener('keydown',e=>{
+      if(e.key==='ArrowDown'||e.key==='ArrowRight'){e.preventDefault();select((i+1)%tabs.length,true)}
+      if(e.key==='ArrowUp'||e.key==='ArrowLeft'){e.preventDefault();select((i-1+tabs.length)%tabs.length,true)}
+    });
+  });
+  function select(i,focus){
+    tabs.forEach((t,j)=>{
+      const on=i===j; t.setAttribute('aria-selected',on); t.tabIndex=on?0:-1;
+      const p=document.getElementById(t.getAttribute('aria-controls'));
+      p.classList.toggle('on',on); p.hidden=!on;
+    });
+    if(focus) tabs[i].focus();
+  }
+  select(0);
+</script>
+</body>
+</html>
